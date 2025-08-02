@@ -1,2 +1,2 @@
 # INTRODUCAO-AO-HTML
-Aprendendo os conceitos e html
+Aprendendo os conceitos do html
